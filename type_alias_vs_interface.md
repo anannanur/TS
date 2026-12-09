@@ -1,4 +1,4 @@
-#Type Alias vs Interface in TypeScript
+# Type Alias vs Interface in TypeScript
 
 ## Introduction
 
@@ -62,7 +62,7 @@ type Student = Person &{
 }
 ```
 
-***Union Types:*** A type alias can create union types, which allow a value to have different possible types.
+**Union Types:** A type alias can create union types, which allow a value to have different possible types.
 
 ```ts
 type ID = number | string;
