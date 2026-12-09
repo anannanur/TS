@@ -23,6 +23,7 @@
 
 ## Blog Posts
 1.[Type_Alias_vs_Interface](./type_alias_vs_interface.md)
+
 2.[TypeScript_code_underhood](./TS_code_underhood.md)
 
 ## Learning Experiences
