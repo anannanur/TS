@@ -1,6 +1,6 @@
 
 
-function multiplyvalue(value:number, multiplyer: number=2){
+function multiplyValue(value:number, multiplyer: number=2){
     return value*multiplyer
 }
 
@@ -81,7 +81,7 @@ class Manager extends Employee{
 function validateAgeAsync(age: number): Promise<string>{
     return new Promise<string>((resolve,reject)=>{
         if(age<18){
-            reject(new Error("Access Denied: Must be18 or older"))
+            reject(new Error("Access Denied: Must be 18 or older"))
         }else{
             setTimeout(()=>{
                 resolve("Access Granted")
