@@ -27,4 +27,4 @@
 2.[TypeScript_code_underhood](./TS_code_underhood.md)
 
 ## Learning Experiences
-Though this assignment, I gained practical experience with TypeScript concepts and learned to write reusable, structured and tyep-safe code.
+Through this assignment, I gained practical experience with TypeScript concepts and learned to write reusable, structured and tyep-safe code.
