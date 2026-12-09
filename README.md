@@ -22,9 +22,9 @@
 ```
 
 ## Blog Posts
-1.[Type_Alias_vs_Interface](./type_alias_vs_interface.md)
+1. [Type_Alias_vs_Interface](./type_alias_vs_interface.md)
 
-2.[TypeScript_code_underhood](./TS_code_underhood.md)
+2. [TypeScript_code_underhood](./TS_code_underhood.md)
 
 ## Learning Experiences
 Through this assignment, I gained practical experience with TypeScript concepts and learned to write reusable, structured and tyep-safe code.
